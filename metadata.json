@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Poker Coach",
+  "description": "An AI-powered poker coach that uses LiveKit to view your screen and provides real-time strategic advice during tournaments using the Gemini API.",
+  "requestFramePermissions": []
+}
